@@ -1,27 +1,39 @@
 <h1 align="center">Hi 👋, I'm Panagiotis</h1>
-<h3 align="center"> A passionate software developer from Greece! In my free time I create Games ,3D Models & Edit Videos! I have worked on many Projects in different Programming Languages! Down bellow there is every Programming Language and Library I have worked with! </h3>
+<h3 align="center">Software developer from Greece who also cuts cinematic edits and builds 3D scenes in Blender.</h3>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=panagiotiskara&label=Profile%20views&color=0e75b6&style=plastic" alt="panagiotiskara" /> </p>
-
-- 🌱 I’m currently learning **UNREAL ENGINE, SOURCE2**
-  
-- 📫 How to reach me **karabakakispanag@gmail.com** 
-
-
-
-<h3 align="center">Connect with me:</h3>
 <p align="center">
-<a href="https://twitter.com/k3n_cs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="k3n_cs" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/panagiotiskar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="panagiotis kar" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@k3n_cs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="k3n_cs" height="30" width="40" /></a>
+  <a href="https://karampakakis.com"><img src="https://img.shields.io/badge/Portfolio-karampakakis.com-7a1f2b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://karampakakis.com/film"><b>🎬 Watch the portfolio film</b></a> — a scroll-driven 3D experience built with Three.js
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=panagiotiskara&show_icons=true&locale=en&layout=compact" alt="panagiotiskara" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=panagiotiskara&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /></p>
 
+- 💼 Software Developer at **Niro Technology**: automation tools, integrations and data workflows in **C# / .NET, SQL Server and Python**
+- 📄 Published my thesis as first author: [*A Web-Based Application for Smart City Data Analysis and Visualization*](https://doi.org/10.3390/fi17050217) (MDPI Future Internet, 2025)
+- 🎞️ I edit videos in **Premiere Pro & After Effects** and model in **Blender**
+- 🌱 Currently learning **Unreal Engine** and **Source 2**
+- 📫 Reach me at **panagiotis@karampakakis.com**
 
-<p><img align="right" src="https://github-readme-streak-stats.herokuapp.com/?user=panagiotiskara&" alt="panagiotiskara" /></p>
+<h3 align="center">Connect with me</h3>
+<p align="center">
+  <a href="https://karampakakis.com"><img src="https://img.shields.io/badge/Website-000000?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/panagiotiskar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@k3n_cs"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.tiktok.com/@k3n_cs"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://x.com/k3n_cs"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
- 
+<h3 align="center">Languages & Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,js,ts,java,cpp,php&perline=8" alt="languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,flask,vite,threejs,vercel&perline=8" alt="web" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sklearn,git,github,vscode&perline=8" alt="data & tools" /><br/>
+  <img src="https://skillicons.dev/icons?i=pr,ae,ps,blender,unity,unreal&perline=8" alt="creative" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=PanagiotisKara&theme=dark&hide_border=true" alt="GitHub streak" />
+</p>
