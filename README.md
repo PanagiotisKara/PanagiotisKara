@@ -32,7 +32,3 @@
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sklearn,git,github,vscode&perline=8" alt="data & tools" /><br/>
   <img src="https://skillicons.dev/icons?i=pr,ae,ps,blender,unity,unreal&perline=8" alt="creative" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=PanagiotisKara&theme=dark&hide_border=true" alt="GitHub streak" />
-</p>
